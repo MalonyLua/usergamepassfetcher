@@ -1,6 +1,1 @@
-proxy for fun hahah (it's not good don't use)
-
-
-
-
-
+# UPDATE: THIS IS NOW USELESS BECAUSE OF ROBLOX'S NEW UPDATE.
